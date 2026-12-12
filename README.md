@@ -236,10 +236,10 @@ The connectors that exist in this repository (see
 ## 📚 Documentation
 
 - [Product Requirements Document](./plans/PRD-002-preflight-integration-tester.md)
-- [Enterprise Connectors Guide](./docs/connectors/README.md) (Coming Soon)
-- [Security & Compliance](./docs/security/README.md) (Coming Soon)
-- [Deployment Guide](./docs/deployment/README.md) (Coming Soon)
-- [API Reference](./docs/api/README.md) (Coming Soon)
+- [Connector architecture](docs/adr/ADR-003-read-only-connector-architecture.md)
+- [Security and credential management](docs/adr/ADR-007-security-and-credential-management.md)
+- [Deployment and containerization](docs/adr/ADR-010-deployment-and-containerization.md)
+- [API framework selection](docs/adr/ADR-002-api-framework-selection.md)
 
 ## 🗺️ Roadmap
 
